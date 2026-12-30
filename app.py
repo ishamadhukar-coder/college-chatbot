@@ -3,7 +3,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 questions = [
-    "canteen"
+    "canteen",
     "what courses are available",
     "where is the college located",
     "when was the college established",
@@ -75,7 +75,7 @@ questions = [
 ]
 answers = [
     # Basic College Information
-    "Yes,available timing 9am to 9pm"
+    "Yes,available timing 9am to 9pm",
     "JUET offers BTech, BBA, Diploma, MTech, MSc and PhD courses.",
     "JUET is located in Raghogarh, Guna, Madhya Pradesh.",
     "JUET was established in 2010.",
